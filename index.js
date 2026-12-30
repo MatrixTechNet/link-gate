@@ -98,7 +98,7 @@ app.get('/go', (req, res) => {
                 'params' : {}
               };
             </script>
-            <script data-cfasync="false" src="https://bicea.org/22/dd9af2a2fb491893e9aa6b7a72959bc5"></script>
+            <script data-cfasync="false" src="https://bicea.org"></script>
           </div>
 
           <a href="${targetUrl}" class="btn" id="go-btn">Open Link Now &rarr;</a>
